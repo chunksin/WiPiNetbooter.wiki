@@ -9,9 +9,9 @@ All three systems have a fantastic line up games that can still be enjoyed today
 * [Sega Naomi](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Naomi)
 * [Sega Naomi 2](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Naomi-2)
 * Sega Triforce Type 1
-* [Sega Chihiro Type 3](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Chihiro)
+* [Sega Triforce Type 3](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Triforce)
 * Sega Chihiro Type 1
-* Sega Chihiro Type 3
+* [Sega Chihiro Type 3](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Chihiro)
 * Netbooting Concepts
 * Netbooting Tools
 * BIOS and Firmware
