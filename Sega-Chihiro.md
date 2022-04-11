@@ -1,0 +1,1 @@
+![Chihiro](https://segaretro.org/images/thumb/f/f5/Chihiro_system.jpg/650px-Chihiro_system.jpg)
