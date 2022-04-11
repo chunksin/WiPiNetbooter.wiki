@@ -1,3 +1,5 @@
 Welcome to the WiPiNetbooter wiki!
 
 This wiki aims to assist people with getting started with the Sega Naomi, Triforce and Chihiro systems and netbooting in general.
+
+In the late 90s, Sega in conjunction with other 3rd party companies produced a line of arcade systems based on hardware used in home consoles of the time. The Sega Naomi and later Naomi 2 were based on the Sega Dreamcast, the Triforce on the Nintendo GameCube and Chihiro on Microsoft's Xbox.
