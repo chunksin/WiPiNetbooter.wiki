@@ -7,7 +7,7 @@ In the late 90s, Sega in conjunction with other 3rd party companies produced a l
 All three systems have a fantastic line up games that can still be enjoyed today. Please follow the links below to get more technical information on each system, an overview of netbooting and useful troubleshooting tips.
 
 * [Sega Naomi](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Naomi)
-* Sega Naomi 2
+* [Sega Naomi 2](https://github.com/chunksin/WiPiNetbooter/wiki/Sega-Naomi-2)
 * Sega Triforce Type 1
 * Sega Triforce Type 3
 * Sega Chihiro Type 1
