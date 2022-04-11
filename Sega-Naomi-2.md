@@ -1,0 +1,1 @@
+![Naomi 2](https://segaretro.org/images/a/a9/NAOMI2.jpg)
