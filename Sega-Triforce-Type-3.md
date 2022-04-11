@@ -1,0 +1,1 @@
+![Triforce](https://segaretro.org/images/thumb/c/c4/Triforce_hardware.jpg/675px-Triforce_hardware.jpg)
